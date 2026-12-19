@@ -1,0 +1,13 @@
+# Logs de execução gerados localmente
+*.log
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+
+# Wordlists grandes (ex.: rockyou.txt) — não versionar
+wordlists/rockyou.txt
+*.gz
+
+# Mantém a pasta images versionada mesmo vazia (via .gitkeep)
+# (adicione aqui suas capturas .png/.jpg conforme necessário)
